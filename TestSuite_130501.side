@@ -1,0 +1,258 @@
+{
+  "id": "5d29c71e-4b3a-4c8d-9a12-130501000001",
+  "version": "2.0",
+  "name": "TestSuite_130501",
+  "url": "https://papergames.io/en/battleship",
+  "tests": [
+    {
+      "id": "5d29c71e-4b3a-4c8d-9a12-130501000009",
+      "name": "UserStoryTest9",
+      "commands": [
+        {
+          "id": "130501-us09-cmd-01",
+          "comment": "Abrir a página principal da loja do PaperGames",
+          "command": "open",
+          "target": "https://papergames.io/en/shop",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "130501-us09-cmd-02",
+          "comment": "Aguardar carregamento visível do corpo da página da loja",
+          "command": "waitForElementVisible",
+          "target": "css=body",
+          "targets": [
+            ["css=body", "css:finder"],
+            ["xpath=//body", "xpath:position"]
+          ],
+          "value": "15000"
+        },
+        {
+          "id": "130501-us09-cmd-03",
+          "comment": "Aceder à categoria de moedas virtuais na loja",
+          "command": "open",
+          "target": "https://papergames.io/en/shop/virtual-coins",
+          "targets": [
+            ["css=a[href*='/en/shop/virtual-coins']", "css:finder"],
+            ["xpath=//a[contains(@href, '/en/shop/virtual-coins')]", "xpath:href"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "130501-us09-cmd-04",
+          "comment": "Aceder à categoria de emojis na loja",
+          "command": "open",
+          "target": "https://papergames.io/en/shop/emojis",
+          "targets": [
+            ["css=a[href*='/en/shop/emojis']", "css:finder"],
+            ["xpath=//a[contains(@href, '/en/shop/emojis')]", "xpath:href"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "130501-us09-cmd-05",
+          "comment": "Aceder à categoria de avatares na loja",
+          "command": "open",
+          "target": "https://papergames.io/en/shop/avatars",
+          "targets": [
+            ["css=a[href*='/en/shop/avatars']", "css:finder"],
+            ["xpath=//a[contains(@href, '/en/shop/avatars')]", "xpath:href"]
+          ],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "5d29c71e-4b3a-4c8d-9a12-130501000010",
+      "name": "UserStoryTest10",
+      "commands": [
+        {
+          "id": "130501-us10-cmd-01",
+          "comment": "Abrir a página de preços da modalidade Gruppo",
+          "command": "open",
+          "target": "https://papergames.io/en/pricing/gruppo",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "130501-us10-cmd-02",
+          "comment": "Verificar cabeçalho visível do plano Gruppo",
+          "command": "waitForElementVisible",
+          "target": "css=h1, h2",
+          "targets": [
+            ["css=h1, h2", "css:finder"],
+            ["xpath=//h1 | //h2", "xpath:position"]
+          ],
+          "value": "15000"
+        },
+        {
+          "id": "130501-us10-cmd-03",
+          "comment": "Abrir a página de preços da subscrição Plus",
+          "command": "open",
+          "target": "https://papergames.io/en/pricing/plus",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "130501-us10-cmd-04",
+          "comment": "Verificar cabeçalho visível do plano Plus",
+          "command": "waitForElementVisible",
+          "target": "css=h1, h2",
+          "targets": [
+            ["css=h1, h2", "css:finder"],
+            ["xpath=//h1 | //h2", "xpath:position"]
+          ],
+          "value": "15000"
+        },
+        {
+          "id": "130501-us10-cmd-05",
+          "comment": "Abrir a página de preços da modalidade Games as a Service",
+          "command": "open",
+          "target": "https://papergames.io/en/pricing/games-as-a-service",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "130501-us10-cmd-06",
+          "comment": "Verificar cabeçalho visível da modalidade Games as a Service",
+          "command": "waitForElementVisible",
+          "target": "css=h1, h2",
+          "targets": [
+            ["css=h1, h2", "css:finder"],
+            ["xpath=//h1 | //h2", "xpath:position"]
+          ],
+          "value": "15000"
+        }
+      ]
+    },
+    {
+      "id": "5d29c71e-4b3a-4c8d-9a12-130501000011",
+      "name": "UserStoryTest11",
+      "commands": [
+        {
+          "id": "130501-us11-cmd-01",
+          "comment": "Abrir a página do jogo de Batalha Naval como ponto de partida",
+          "command": "open",
+          "target": "https://papergames.io/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "130501-us11-cmd-02",
+          "comment": "Navegar para a página do jogo de Xadrez no catálogo",
+          "command": "open",
+          "target": "https://papergames.io/en/chess",
+          "targets": [
+            ["css=a[href*='/en/chess']", "css:finder"],
+            ["xpath=//a[contains(@href, '/en/chess')]", "xpath:href"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "130501-us11-cmd-03",
+          "comment": "Navegar para a página do jogo de Damas no catálogo",
+          "command": "open",
+          "target": "https://papergames.io/en/checkers",
+          "targets": [
+            ["css=a[href*='/en/checkers']", "css:finder"],
+            ["xpath=//a[contains(@href, '/en/checkers')]", "xpath:href"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "130501-us11-cmd-04",
+          "comment": "Navegar para a página do jogo Connect 4 no catálogo",
+          "command": "open",
+          "target": "https://papergames.io/en/connect4",
+          "targets": [
+            ["css=a[href*='/en/connect4']", "css:finder"],
+            ["xpath=//a[contains(@href, '/en/connect4')]", "xpath:href"]
+          ],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "5d29c71e-4b3a-4c8d-9a12-130501000012",
+      "name": "UserStoryTest12",
+      "commands": [
+        {
+          "id": "130501-us12-cmd-01",
+          "comment": "Abrir a página de novidades (changelog) da plataforma",
+          "command": "open",
+          "target": "https://papergames.io/en/changelog",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "130501-us12-cmd-02",
+          "comment": "Verificar carregamento do cabeçalho no changelog",
+          "command": "waitForElementVisible",
+          "target": "css=h1, h2",
+          "targets": [
+            ["css=h1, h2", "css:finder"],
+            ["xpath=//h1 | //h2", "xpath:position"]
+          ],
+          "value": "15000"
+        },
+        {
+          "id": "130501-us12-cmd-03",
+          "comment": "Abrir o artigo ranka no blogue oficial",
+          "command": "open",
+          "target": "https://papergames.io/en/blog/ranka",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "130501-us12-cmd-04",
+          "comment": "Verificar carregamento do cabeçalho do artigo no blogue",
+          "command": "waitForElementVisible",
+          "target": "css=h1, h2",
+          "targets": [
+            ["css=h1, h2", "css:finder"],
+            ["xpath=//h1 | //h2", "xpath:position"]
+          ],
+          "value": "15000"
+        },
+        {
+          "id": "130501-us12-cmd-05",
+          "comment": "Abrir o portal de documentação para programadores",
+          "command": "open",
+          "target": "https://developers.papergames.io/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "130501-us12-cmd-06",
+          "comment": "Verificar carregamento visível do portal de programadores",
+          "command": "waitForElementVisible",
+          "target": "css=body",
+          "targets": [
+            ["css=body", "css:finder"],
+            ["xpath=//body", "xpath:position"]
+          ],
+          "value": "15000"
+        }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "5d29c71e-4b3a-4c8d-9a12-130501000099",
+      "name": "Default Suite",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": [
+        "5d29c71e-4b3a-4c8d-9a12-130501000009",
+        "5d29c71e-4b3a-4c8d-9a12-130501000010",
+        "5d29c71e-4b3a-4c8d-9a12-130501000011",
+        "5d29c71e-4b3a-4c8d-9a12-130501000012"
+      ]
+    }
+  ],
+  "urls": [
+    "https://papergames.io/en/battleship"
+  ],
+  "plugins": []
+}
