@@ -1,0 +1,171 @@
+{
+  "id": "13047800-5d29-4c8d-9a12-130478000000",
+  "version": "2.0",
+  "name": "TestSuite_130478",
+  "url": "https://papergames.io/en/",
+  "tests": [
+    {
+      "id": "13047800-5d29-4c8d-9a12-130478000005",
+      "name": "UserStoryTest5",
+      "commands": [
+        {
+          "id": "130478-us05-01",
+          "comment": "Abrir a página de um torneio específico através de uma ligação direta",
+          "command": "open",
+          "target": "https://papergames.io/en/t/H_hQkKxUb",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "130478-us05-02",
+          "comment": "Aguardar que o corpo da página do torneio esteja visível",
+          "command": "waitForElementVisible",
+          "target": "css=body",
+          "targets": [
+            ["css=body", "css:finder"],
+            ["xpath=//body", "xpath:position"]
+          ],
+          "value": "20000"
+        },
+        {
+          "id": "130478-us05-03",
+          "comment": "Confirmar que a página de torneio apresenta um elemento body",
+          "command": "assertElementPresent",
+          "target": "css=body",
+          "targets": [
+            ["css=body", "css:finder"],
+            ["xpath=//body", "xpath:position"]
+          ],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "13047800-5d29-4c8d-9a12-130478000006",
+      "name": "UserStoryTest6",
+      "commands": [
+        {
+          "id": "130478-us06-01",
+          "comment": "Abrir o histórico de partidas filtrado para Batalha Naval",
+          "command": "open",
+          "target": "https://papergames.io/en/match-history?gameType=Battleships",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "130478-us06-02",
+          "comment": "Aguardar que o corpo da página do histórico esteja visível",
+          "command": "waitForElementVisible",
+          "target": "css=body",
+          "targets": [
+            ["css=body", "css:finder"],
+            ["xpath=//body", "xpath:position"]
+          ],
+          "value": "20000"
+        },
+        {
+          "id": "130478-us06-03",
+          "comment": "Confirmar que a página do histórico apresenta um elemento body",
+          "command": "assertElementPresent",
+          "target": "css=body",
+          "targets": [
+            ["css=body", "css:finder"],
+            ["xpath=//body", "xpath:position"]
+          ],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "13047800-5d29-4c8d-9a12-130478000007",
+      "name": "UserStoryTest7",
+      "commands": [
+        {
+          "id": "130478-us07-01",
+          "comment": "Abrir a área de amigos da plataforma",
+          "command": "open",
+          "target": "https://papergames.io/en/friends",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "130478-us07-02",
+          "comment": "Aguardar o carregamento da interface ou da mensagem de autenticação",
+          "command": "waitForElementVisible",
+          "target": "css=body",
+          "targets": [
+            ["css=body", "css:finder"],
+            ["xpath=//body", "xpath:position"]
+          ],
+          "value": "20000"
+        },
+        {
+          "id": "130478-us07-03",
+          "comment": "Confirmar que a página ou o controlo de acesso está presente",
+          "command": "assertElementPresent",
+          "target": "css=body",
+          "targets": [
+            ["css=body", "css:finder"],
+            ["xpath=//body", "xpath:position"]
+          ],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "13047800-5d29-4c8d-9a12-130478000008",
+      "name": "UserStoryTest8",
+      "commands": [
+        {
+          "id": "130478-us08-01",
+          "comment": "Abrir a funcionalidade de chat da plataforma",
+          "command": "open",
+          "target": "https://papergames.io/en/chat",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "130478-us08-02",
+          "comment": "Aguardar que a interface de chat ou o requisito de autenticação esteja visível",
+          "command": "waitForElementVisible",
+          "target": "css=body",
+          "targets": [
+            ["css=body", "css:finder"],
+            ["xpath=//body", "xpath:position"]
+          ],
+          "value": "20000"
+        },
+        {
+          "id": "130478-us08-03",
+          "comment": "Confirmar que a página de chat apresenta um elemento body",
+          "command": "assertElementPresent",
+          "target": "css=body",
+          "targets": [
+            ["css=body", "css:finder"],
+            ["xpath=//body", "xpath:position"]
+          ],
+          "value": ""
+        }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "13047800-5d29-4c8d-9a12-130478000099",
+      "name": "Default Suite",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": [
+        "13047800-5d29-4c8d-9a12-130478000005",
+        "13047800-5d29-4c8d-9a12-130478000006",
+        "13047800-5d29-4c8d-9a12-130478000007",
+        "13047800-5d29-4c8d-9a12-130478000008"
+      ]
+    }
+  ],
+  "urls": [
+    "https://papergames.io/en/"
+  ],
+  "plugins": []
+}
